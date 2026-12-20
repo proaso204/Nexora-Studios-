@@ -1,4 +1,4 @@
-        if success else
+if success else
         "❌ No se pudo enviar el registro. Revisa LOG_CHANNEL_ID y los permisos."
     )
     await interaction.followup.send(message, ephemeral=True)
@@ -45,4 +45,3 @@ if __name__ == "__main__":
     if not TOKEN:
         raise RuntimeError("Falta la variable DISCORD_TOKEN en el entorno de Render.")
     bot.run(TOKEN)
-
